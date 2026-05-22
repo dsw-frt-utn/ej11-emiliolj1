@@ -32,11 +32,11 @@ public class CasoList
         alumnos.Remove(alumno);
     }
 
-    public void RemoveAlumnoID(int id)
+    public void RemoveAlumnoID(int index)
     {
-        if (id >= 0 && id < alumnos.Count)
+        if (index >= 0 && index < alumnos.Count)
         {
-            alumnos.RemoveAt(id);
+            alumnos.RemoveAt(index);
         }
     }
 }
