@@ -2,9 +2,9 @@
 
 public class Alumno
 {
-    public int Id { get; }
-    public string Nombre { get; }
-    public double Promedio { get; }
+    public int Id { get; set; }
+    public string Nombre { get; set; }
+    public double Promedio { get; set; }
 
     public Alumno(int id, string nombre, double promedio)
     {
