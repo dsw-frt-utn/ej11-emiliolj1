@@ -1,5 +1,4 @@
 ﻿using Dsw2026Ej11.Domain;
-using System.Collections.Generic;
 namespace Dsw2026Ej11.Collections;
 
 //Crear un campo que represente una lista de alumnos (List<>)

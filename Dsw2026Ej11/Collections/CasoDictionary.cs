@@ -11,7 +11,7 @@ public class CasoDictionary
 {
     public readonly Dictionary<int, Alumno> alumnos = new();
 
-    public void addAlumno(Alumno alumno)
+    public void AddAlumno(Alumno alumno)
     {
         alumnos.Add(alumno.Id, alumno);
     }
